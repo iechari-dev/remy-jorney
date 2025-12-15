@@ -1,0 +1,376 @@
+/* grands écrans*/
+body {
+  font-size: 18px;
+  background-color: lightblue;
+}
+
+/* Tablette  */
+@media (max-width: 1024px) and (min-width: 768px) {
+  body {
+    font-size: 16px;
+    background-color: lightgreen;
+  }
+}
+
+/* Mobile   */
+@media (max-width: 767px) {
+  body {
+    font-size: 14px;
+    background-color: lightcoral;
+  }
+}
+
+/* page1 */
+body.home-page {
+    background-image: url("WhatsApp Bild 2025-12-14 um 12.57.31_23f7bcb1.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+body.home-page .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.nav-links ul {
+    list-style: none;         
+    display: flex;            
+    gap: 30px;                
+    margin: 0;
+    padding: 0;
+    align-items: center;      
+}
+
+.nav-links ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links ul li a:hover {
+    text-decoration: underline;
+}
+
+
+body.home-page .navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.home-page .navbar .logo .remy {
+    color: #f8f1f1;
+}
+
+body.home-page .navbar .logo .jorney {
+    color: #791212;
+}
+
+
+body.home-page .content {
+    padding: 100px 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+body.home-page .content h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+body.home-page .content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* page2 */
+
+body.about-page {
+    background-color: rgb(79, 8, 8);   
+    background-image: none;  
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+body.about-page .content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+body.about-page .back-home {
+    padding: 20px 50px;
+}
+
+body.about-page .back-home a {
+    color: white;
+    text-decoration: underline;
+    font-size: 18px;
+}
+.about-container {
+    display: flex;            
+    align-items: center;     
+    gap: 40px;                
+    padding: 50px;
+}
+.about-image img {
+    width: 400px;             
+    height: 400px;
+    border-radius: 10px;      
+}
+.about-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/*  page 3*/
+body.madeby-page {
+    background-image: url("WhatsApp Bild 2025-12-14 um 16.32.07_538540ac.jpg");
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+body.madeby-page .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+/* Navbar : lien sur la même ligne */
+body.madeby-page .nav-links ul {
+    list-style: none;         
+    display: flex;            
+    gap: 30px;                
+    margin: 0;
+    padding: 0;
+    align-items: center;      
+}
+
+body.madeby-page .nav-links ul li a {
+    color: rgb(40, 36, 36);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+body.madeby-page .nav-links ul li a:hover {
+    text-decoration: underline;
+}
+
+body.madeby-page .navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.madeby-page .navbar .logo .remy {
+    color: #f8f1f1;
+}
+
+body.madeby-page .navbar .logo .jorney {
+    color: #791212;
+}
+
+
+
+.box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.box {
+    background-color: rgba(87, 5, 17, 0.667); /* léger fond pour détacher */
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+    padding-top: 20px;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+.box img {
+    width: 80%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.box-text {
+    padding: 15px;
+    font-size: 16px;
+    line-height: 1.4;
+    color: rgb(242, 234, 234); 
+} 
+   /* page4 */
+
+
+.join-form {
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: rgba(199, 195, 145, 0.123);
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Champs du formulaire */
+.join-form input,
+.join-form textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Bouton */
+.join-form button {
+    padding: 12px;
+    background-color: white;
+    color: #7b1212;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.join-form button:hover {
+    background-color: #f2f2f2;
+}
+
+
+body.join-page .content {
+    text-align: center;
+}
+body.join-page .navbar {
+    display: flex;               
+    justify-content : space-between;      
+    padding: 20px 50px;
+}
+
+
+body.join-page .nav-links ul {
+    list-style: none;         
+    display: flex;            
+    gap: 30px;                
+    margin: 0;
+    padding: 0;
+    align-items: center;      
+}
+
+body.join-page .nav-links ul li a {
+    color: rgb(1, 1, 1);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+body.join-page .nav-links ul li a:hover {
+    text-decoration: underline;
+}
+
+body.join-page .navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.join-page .navbar .logo .remy {
+    color: #efe8e8;
+}
+
+body.join-page .navbar .logo .jorney {
+    color: #791212;
+}
+body.join-page {
+    background-image: url("WhatsApp Bild 2025-12-14 um 17.50.36_d4ca2e73.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: rgb(3, 2, 2);
+    font-family: Arial, sans-serif;
+}
+/* page5 */
+body.merci-page {
+    color: #686262;
+
+    background-image: url("WhatsApp Bild 2025-12-15 um 08.38.51_efda2683.jpg");
+    background-size:contain;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body.merci-page .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+body.merci-page .nav-links ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+body.merci-page .nav-links ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+body.merci-page .nav-links ul li a:hover {
+    text-decoration: underline;
+}
+
+body.merci-page .navbar .logo .remy {
+    color: #f8f1f1;
+}
+
+body.merci-page .navbar .logo .jorney {
+    color: #791212;
+}
+body.merci-page .navbar .logo  {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body.merci-page .content {
+    text-align: center;
+    padding: 150px 20px;
+}
+
+body.merci-page .content h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+body.merci-page .content p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+
